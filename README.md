@@ -315,6 +315,8 @@ Suggestions are welcome, but **this is a curated list, not a directory.** Read [
 
 Maintained by [Max Braglia](https://maxbraglia.com). I build, market and monetize digital assets, and help small and regulated businesses put AI to work through [MaxterMedia](https://maxtermedia.com) and [RIA Marketing Engine](https://riamarketingengine.com).
 
+I also built [AI Visibility Skills](https://github.com/jmedia65/ai-visibility-skills), a free, open-source pack of Agent Skills for checking and fixing how local and regulated service businesses show up in ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews. It starts with a full AI visibility audit that gives you the five next fixes, with evidence. More skills are on the way.
+
 I write about what actually works at [The Operator's Notebook](https://maxbraglia.substack.com).
 
 Connect: [LinkedIn](https://www.linkedin.com/in/maxbraglia/) · [X](https://x.com/maxbraglia) · [GitHub](https://github.com/jmedia65)
