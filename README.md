@@ -72,6 +72,7 @@ Install one, try it on a real task, and keep what works. You don't need all of t
 - **[nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin)**: SEO, GEO, Google Ads, Meta Ads, GA4/Search Console and WordPress workflows, with explicit approval steps before any change goes live. Good if you want one plugin that covers organic and paid. MIT. The team also sells NotFair, a paid ads management product.
 - **[onvoyage-ai/gtm-engineer-skills](https://github.com/onvoyage-ai/gtm-engineer-skills)**: A pipeline of AEO/GEO skills: brand research, prompt targets, content planning, writing, claim verification, website AEO audit and fixes. Each step writes a file the next step reads. MIT.
 - **[Ryze-AI-Adgent/open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills)**: SEO and GEO skills that work from your real Search Console and GA4 data, not estimates. Vendor-backed: built around Ryze's hosted MCP connector. MIT.
+- **[Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)**: A Claude Code plugin for website audits, content planning, schema markup and link checks. It can assess AI search visibility from public signals without a separate SEO account. MIT.
 
 ### Ad Creative Skills
 
