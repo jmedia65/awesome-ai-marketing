@@ -101,6 +101,7 @@ Connect your assistant to the systems where your numbers live. **Start read-only
 ### Ads
 
 - **[Google Ads MCP](https://github.com/googleads/google-ads-mcp)**: Official. Query campaigns, performance and search terms.
+- **[Improvado MCP](https://github.com/tekliner/improvado-mcp)**: Compare spend across Google Ads and Meta Ads accounts connected to your Improvado workspace. Vendor-backed, hosted by Improvado. The setup files are MIT-licensed.
 - For Meta, LinkedIn, Reddit and TikTok Ads, the [NotFair](https://github.com/nowork-studio/notfair-plugin) skills (above) connect to those platforms directly.
 
 ### CRM, Email & Commerce
