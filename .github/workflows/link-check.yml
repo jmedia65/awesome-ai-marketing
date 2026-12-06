@@ -25,7 +25,7 @@ jobs:
             --no-progress
             --max-retries 3
             --timeout 30
-            --accept 200,206,403,429
+            --accept 200,202,206,403,429
             --exclude 'ftc\.gov'
             --exclude 'linkedin\.com'
             --exclude 'gemini\.google\.com'
