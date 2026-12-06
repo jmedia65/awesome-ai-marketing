@@ -75,6 +75,7 @@ Install one, try it on a real task, and keep what works. You don't need all of t
 
 ### Ad Creative Skills
 
+- **[Kling AI](https://github.com/klingai-tech/claude-plugin)**: Official skills and hosted MCP server for Kling's image and video models: storyboards, product-to-video ads, lifestyle stills and reusable brand characters. Checks the credit cost before each paid generation. Requires a Kling account with credits. MIT.
 - **[SupercmoHQ/superCMO-skills](https://github.com/SupercmoHQ/superCMO-skills)**: Skills plus a local MCP server that turn a product photo and a brief into ad creative: UGC-style video, product photography, image ads. Free with your own API keys, or pay per use on SuperCMO's hosted version. Apache-2.0.
 - **[smixs/creative-director-skill](https://github.com/smixs/creative-director-skill)**: An ideation skill that applies 20+ structured creativity methods (SCAMPER, TRIZ, synectics) and scores the ideas. Useful when campaign concepts all start to sound the same. CC-BY-4.0.
 
