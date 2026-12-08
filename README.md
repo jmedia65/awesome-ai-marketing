@@ -110,6 +110,7 @@ Connect your assistant to the systems where your numbers live. **Start read-only
 - **[HubSpot MCP](https://developers.hubspot.com/ai-tools/mcp)**: Official. CRM records, deals and marketing data.
 - **[Klaviyo MCP](https://developers.klaviyo.com/en/docs/klaviyo_mcp_server)**: Official. Email and SMS performance, segments and campaigns.
 - **[Poptin MCP](https://developers.poptin.com/docs/mcp)**: Official, hosted. Draft email campaigns, build audience segments, and review email and popup or form results. Requires a Poptin account.
+- **[TinTin MCP](https://github.com/Tintin-Intellegence-Limited/tintin-mcp)**: Official, hosted, vendor-backed. For fashion sellers: audits a Shopify store's listing photos for stale or off-season images, and turns garment photos into on-model shots. The audit and one preview work without an account; generating more images requires TinTin credits.
 
 ### Web Data & Research
 
