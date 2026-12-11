@@ -116,6 +116,7 @@ Connect your assistant to the systems where your numbers live. **Start read-only
 - **[Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server)**: Official. Search and scrape web pages into clean text. Great for competitor research.
 - **[Apify MCP](https://github.com/apify/apify-mcp-server)**: Official. Thousands of ready-made scrapers for social, maps, search and marketplaces.
 - **[Bright Data MCP](https://github.com/brightdata/brightdata-mcp)**: Official. Public web data at scale, with unblocking built in.
+- **[500Toolbox MCP](https://www.500toolbox.com/api)**: Official, hosted. A general purpose MCP server with 30 tools for SEO checks, network and DNS lookups, hashing, PDF handling and image work, for marketers who want an assistant to run small web and content checks. Vendor-backed. API key required. Free tier: 100 credits per month plus 200 welcome credits, then pay per successful call with no subscription.
 
 ### Glue
 
