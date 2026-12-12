@@ -110,6 +110,7 @@ Connect your assistant to the systems where your numbers live. **Start read-only
 - **[HubSpot MCP](https://developers.hubspot.com/ai-tools/mcp)**: Official. CRM records, deals and marketing data.
 - **[Klaviyo MCP](https://developers.klaviyo.com/en/docs/klaviyo_mcp_server)**: Official. Email and SMS performance, segments and campaigns.
 - **[Poptin MCP](https://developers.poptin.com/docs/mcp)**: Official, hosted. Draft email campaigns, build audience segments, and review email and popup or form results. Requires a Poptin account.
+- **[MCPMails](https://github.com/FlicLabs/mcpmails-mcp)**: Official, hosted (`https://mcpmails.com/mcp`, MIT companion repo). Send real physical USPS direct mail (4x6/6x9 tracked QR postcards, First-Class letters, Certified Mail, neighborhood EDDM carrier-route drops) and manage custom-domain email fleets across 85+ tools. Zero-auth for quotes and USPS route lookup; pay-per-use via Stripe or HTTP x402 Base USDC.
 
 ### Web Data & Research
 
