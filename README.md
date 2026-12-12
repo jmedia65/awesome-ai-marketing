@@ -154,6 +154,7 @@ People now ask ChatGPT, Perplexity, Gemini and Google AI Mode for recommendation
 - **[limelit-co/open](https://github.com/limelit-co/open)**: Self-hosted tracking across ChatGPT, Claude, Perplexity, Gemini and Google. Apache-2.0. Also sold as a hosted service (Limelit Cloud).
 - **[danishashko/geo-aeo-tracker](https://github.com/danishashko/geo-aeo-tracker)**: Lightweight tracker plus AEO checker. MIT.
 - **[yaojingang/GEOInflow](https://github.com/yaojingang/GEOInflow)**: Self-hosted analytics for AI crawler visits and AI-referred traffic. MIT.
+- **[AlexjComeau/marmalade](https://github.com/AlexjComeau/marmalade)**: Local tracker for marketers and agencies that records which brands ChatGPT, Gemini, Perplexity, Copilot and Google's AI answers name and cite for buyer questions, then ranks the pages to write or fix. Starts with no API key through Claude Code, Codex or Gemini CLI. MIT.
 
 > **Reality check:** AI answers vary by prompt, location and day. Treat any visibility score as a trend line, not a ranking. Fix what's clearly missing from your own site first; it's free and usually the biggest win.
 
