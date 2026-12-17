@@ -41,6 +41,7 @@ A year ago, "AI marketing" meant picking the right SaaS tool. Today a growing sh
 - **[OpenAI Codex](https://learn.chatgpt.com/docs)**: OpenAI's agent. Supports [skills](https://learn.chatgpt.com/docs/build-skills) and MCP, and most skill packs below install into it too.
 - **[VS Code](https://code.visualstudio.com)**: The classic free editor, still one of my daily tools. Use it to inspect files and review what an agent changed, or run agents inside it with the [Claude Code](https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code) and [Codex](https://marketplace.visualstudio.com/items?itemName=openai.chatgpt) extensions.
 - **[Cursor](https://cursor.com)**: AI code editor. Useful if you also build landing pages or internal tools.
+- **[Orkas](https://github.com/Orkas-AI/Orkas)**: Open-source, local-first desktop workspace for marketing teams to turn a product brief and project files into draft copy and an editable deck with specialist agents. MIT; managed model usage may cost extra.
 
 ### Learn the Building Blocks
 
