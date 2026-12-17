@@ -103,6 +103,7 @@ Connect your assistant to the systems where your numbers live. **Start read-only
 
 - **[Google Ads MCP](https://github.com/googleads/google-ads-mcp)**: Official. Query campaigns, performance and search terms.
 - **[Improvado MCP](https://github.com/tekliner/improvado-mcp)**: Official, hosted. Ask questions across the ad, analytics and CRM data in your Improvado workspace, such as comparing Google Ads and Meta Ads spend in one query. Requires an Improvado account.
+- **[Synter MCP](https://github.com/Synter-Media-AI/mcp-server)**: Open-source MCP server for reading and running ad campaigns across 43+ ad platforms, including Google, Meta, LinkedIn, Microsoft, TikTok and Reddit, from Claude, ChatGPT, Cursor or Codex. Writes stage paused campaigns and wait for your approval, with spend caps. MIT. **Vendor-backed:** it connects to Synter's hosted platform, where reading your own data costs $0 and write tools need a paid plan.
 - For Meta, LinkedIn, Reddit and TikTok Ads, the [NotFair](https://github.com/nowork-studio/notfair-plugin) skills (above) connect to those platforms directly.
 
 ### CRM, Email & Commerce
