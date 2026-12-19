@@ -258,6 +258,7 @@ The best SaaS tools in each category, trimmed. Most tools now have an AI assista
 - **[MailerLite](https://mailerlite.com)**: Affordable, clean, and an early MCP supporter.
 - **[Brevo](https://www.brevo.com)**: Budget-friendly with a generous free tier.
 - **[Instantly](https://instantly.ai)**: Cold email infrastructure and deliverability for outbound teams.
+- **[traxy](https://traxy.ai)**: AI GTM engine for B2B teams for ICP prospecting, contact enrichment, and LinkedIn and email outbound campaigns with remote MCP support.
 
 ### Customer Service
 
