@@ -116,6 +116,7 @@ Connect your assistant to the systems where your numbers live. **Start read-only
 - **[Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server)**: Official. Search and scrape web pages into clean text. Great for competitor research.
 - **[Apify MCP](https://github.com/apify/apify-mcp-server)**: Official. Thousands of ready-made scrapers for social, maps, search and marketplaces.
 - **[Bright Data MCP](https://github.com/brightdata/brightdata-mcp)**: Official. Public web data at scale, with unblocking built in.
+- **[WebExtrator MCP](https://github.com/AceDataCloud/WebExtratorMCP)**: Extracts structured fields from public landing pages and retrieves asynchronous results in batches for marketing research. Vendor-backed, metered API. MIT.
 
 ### Glue
 
