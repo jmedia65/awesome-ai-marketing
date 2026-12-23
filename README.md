@@ -246,6 +246,7 @@ The best SaaS tools in each category, trimmed. Most tools now have an AI assista
 ### Visual & Video
 
 - **[Fal](https://fal.ai/)**: One API for the top image, video and audio generation models. My go-to for media creation.
+- **[MartLLM](https://martllm.com/docs/mcp)**: Hosted API and MCP server over 340+ media models that also reads a product page into structured JSON first, so ad stills and video come from the real listing. Prepays per call with a quote and a cost ceiling; no free tier.
 - **[Canva](https://canva.com/magic/)**: Magic Studio for AI design, image editing and resizing at scale.
 - **[Descript](https://descript.com)**: Edit video by editing the transcript. Removes filler words and cuts social clips.
 - **[OpusClip](https://opus.pro)**: Turns long videos and podcasts into short clips with captions.
