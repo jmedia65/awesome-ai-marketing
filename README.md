@@ -250,6 +250,7 @@ The best SaaS tools in each category, trimmed. Most tools now have an AI assista
 - **[Descript](https://descript.com)**: Edit video by editing the transcript. Removes filler words and cuts social clips.
 - **[OpusClip](https://opus.pro)**: Turns long videos and podcasts into short clips with captions.
 - **[HeyGen](https://heygen.com)** / **[Synthesia](https://synthesia.io)**: AI avatar videos and translation. HeyGen leans marketing and UGC; Synthesia leans training and enterprise.
+- **[Tagshop AI](https://tagshop.ai/)**: UGC-style video ads with AI avatars and voiceovers for e-commerce brands. Also has an [MCP server](https://tagshop.ai/ai-mcp) so Claude or ChatGPT can generate the videos and images directly.
 
 ### Email
 
