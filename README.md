@@ -151,7 +151,6 @@ People now ask ChatGPT, Perplexity, Gemini and Google AI Mode for recommendation
 ### Visibility Trackers (Open Source)
 
 - **[elmohq/elmo](https://github.com/elmohq/elmo)**: Track how AI engines mention and cite your brand. Self-hostable. MIT. Also sold as a hosted service (Elmo Cloud).
-- **[limelit-co/open](https://github.com/limelit-co/open)**: Self-hosted tracking across ChatGPT, Claude, Perplexity, Gemini and Google. Apache-2.0. Also sold as a hosted service (Limelit Cloud).
 - **[danishashko/geo-aeo-tracker](https://github.com/danishashko/geo-aeo-tracker)**: Lightweight tracker plus AEO checker. MIT.
 - **[yaojingang/GEOInflow](https://github.com/yaojingang/GEOInflow)**: Self-hosted analytics for AI crawler visits and AI-referred traffic. MIT.
 
