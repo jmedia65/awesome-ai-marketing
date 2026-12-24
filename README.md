@@ -110,6 +110,7 @@ Connect your assistant to the systems where your numbers live. **Start read-only
 - **[HubSpot MCP](https://developers.hubspot.com/ai-tools/mcp)**: Official. CRM records, deals and marketing data.
 - **[Klaviyo MCP](https://developers.klaviyo.com/en/docs/klaviyo_mcp_server)**: Official. Email and SMS performance, segments and campaigns.
 - **[Poptin MCP](https://developers.poptin.com/docs/mcp)**: Official, hosted. Draft email campaigns, build audience segments, and review email and popup or form results. Requires a Poptin account.
+- **[Autotouch AI MCP](https://www.autotouch.ai/docs/api/connect-chatgpt-claude)**: Official, hosted ([GitHub](https://github.com/Autotouch-AI/autotouch-mcp)). Query Research Tables, enrich B2B contacts across 5 providers, and draft multichannel email and LinkedIn outreach with human-in-the-loop approval before anything goes out, with 2-way Attio and HubSpot sync. Requires an Autotouch AI account.
 
 ### Web Data & Research
 
