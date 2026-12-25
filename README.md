@@ -191,6 +191,7 @@ Skills have replaced a lot of one-off prompting. A good prompt is still the fast
 - **[OpenAI Agents SDK](https://github.com/openai/openai-agents-python)**: Lightweight Python framework for multi-agent workflows.
 - **[Agno](https://github.com/agno-agi/agno)**: My go-to when I need a framework. Agents, teams and workflows that run in your own cloud.
 - **[CrewAI](https://github.com/crewAIInc/crewAI)**: Role-based agent teams. Works with any LLM.
+- [AdPlus](https://adplus.com) - Plan, launch and optimise ad campaigns across 13 networks from one brief — with AI that writes the creative and an autopilot that tunes the spend.
 - [Inside the Agent](https://insidetheagent.dev/): My free course. Understand how AI agents work, one Python step at a time, no framework required.
 
 ---
