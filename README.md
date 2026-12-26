@@ -116,6 +116,7 @@ Connect your assistant to the systems where your numbers live. **Start read-only
 - **[Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server)**: Official. Search and scrape web pages into clean text. Great for competitor research.
 - **[Apify MCP](https://github.com/apify/apify-mcp-server)**: Official. Thousands of ready-made scrapers for social, maps, search and marketplaces.
 - **[Bright Data MCP](https://github.com/brightdata/brightdata-mcp)**: Official. Public web data at scale, with unblocking built in.
+- **[NENE Video Remote MCP](https://nene.video/can-claude-make-videos)**: Hosted, zero-auth, read-only Streamable HTTP server (`https://mcp.nene.video/mcp`, 5 tools) for 60fps HTML motion snippets, SaaS launch storyboards, VIDEO.md remakes, and free preview renders (3/hr). Official registry: `io.github.tengbot/nene-video-mcp`. MCP tools are $0 free; optional watermark-free exports use one-time $9.90 packs (zero subscriptions).
 
 ### Glue
 
