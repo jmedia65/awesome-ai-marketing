@@ -165,6 +165,7 @@ People now ask ChatGPT, Perplexity, Gemini and Google AI Mode for recommendation
 - **[n8n](https://n8n.io)**: Open-source, self-hostable automation and the go-to for AI agent workflows. Connects to OpenAI, Claude, Gemini and local models, with custom code at any step. Browse the [community workflow library](https://n8n.io/workflows/) before building from scratch.
 - **[Make](https://make.com/en/ai-automation)**: Visual automation with built-in AI modules and agents. More powerful than Zapier, more accessible than n8n.
 - **[Zapier](https://zapier.com)**: The most integrations and the lowest learning curve. Best for non-technical teams who want reliable automation fast.
+- **[Open Marketing Agency](https://github.com/useoma/openmarketing.agency)**: Self-hosted autonomous AI marketing agency built on Hermes Agent that runs all kinds of marketing end to end for small teams and solopreneurs, including SEO, social, UGC, email, launches such as Product Hunt, tutorials, and custom campaigns from plain-language requests, then measures results and iterates. Runs on your own server with your own model key, with human approval by default ([website](https://openmarketing.agency)). Apache-2.0.
 
 ### Workflow Libraries
 
