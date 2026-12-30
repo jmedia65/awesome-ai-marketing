@@ -169,6 +169,7 @@ People now ask ChatGPT, Perplexity, Gemini and Google AI Mode for recommendation
 ### Workflow Libraries
 
 - [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates): 280+ free n8n templates, many for marketing (email, social, content, lead handling).
+- **[Shipflows](https://shipflows.app)**: Directory of copyable AI agent workflows for n8n, Make and Claude Code, including social drafts from research, lead triage and competitor price tracking. Free to read. Vendor-backed: the site also sells template packs.
 
 ### Playbooks (How the Work Gets Done)
 
