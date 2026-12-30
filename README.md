@@ -212,6 +212,7 @@ Every AI tool gets things wrong sometimes. The question is whether you catch it 
 
 - [FTC: Endorsements, Influencers, and Reviews](https://www.ftc.gov/business-guidance/advertising-marketing/endorsements-influencers-reviews): US rules on testimonials, reviews and influencer disclosures. They apply to AI-generated content too.
 - [SEC Marketing Rule FAQ](https://www.sec.gov/investment/marketing-faq): For financial advisors. Testimonials, performance claims and what counts as an advertisement.
+- [AI Chatbot Disclosure Laws by State](https://aiagentsearch.ai/ai-chatbot-disclosure-laws-by-state.html): For anyone running a chatbot on a US site. Which states make you tell people they are talking to AI, who is covered, and a link to each official text.
 
 > **Rule of thumb for finance, health and legal:** have AI draft and flag, and have a human approve. Never let a model be the only source for a number, a claim or a promise.
 
