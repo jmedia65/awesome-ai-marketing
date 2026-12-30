@@ -110,6 +110,7 @@ Connect your assistant to the systems where your numbers live. **Start read-only
 - **[HubSpot MCP](https://developers.hubspot.com/ai-tools/mcp)**: Official. CRM records, deals and marketing data.
 - **[Klaviyo MCP](https://developers.klaviyo.com/en/docs/klaviyo_mcp_server)**: Official. Email and SMS performance, segments and campaigns.
 - **[Poptin MCP](https://developers.poptin.com/docs/mcp)**: Official, hosted. Draft email campaigns, build audience segments, and review email and popup or form results. Requires a Poptin account.
+- **[AlphaDrama MCP](https://www.getalphadrama.com/auth.md)**: Official, hosted. Remote MCP server for turning product photos into 9:16 commerce video ads (80+ formats with packaging-text verification) and vertical short dramas with 3-view casting sheets. Exact credit quote before render; Free $0 tier available.
 
 ### Web Data & Research
 
