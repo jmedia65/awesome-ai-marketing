@@ -134,6 +134,7 @@ People now ask ChatGPT, Perplexity, Gemini and Google AI Mode for recommendation
 - [OpenAI: Overview of OpenAI crawlers](https://developers.openai.com/api/docs/bots): What OAI-SearchBot and GPTBot do, and how to allow ChatGPT search without allowing training.
 - [GEO: Generative Engine Optimization (Princeton et al.)](https://arxiv.org/abs/2311.09735): The paper that named the field. Citing sources, adding statistics and quoting experts measurably raised visibility in AI answers.
 - [llms.txt](https://llmstxt.org/): A proposed file that points AI tools to your key content. Cheap to add. Don't expect miracles: major AI search engines haven't committed to using it.
+- [AI Crawlers, /llms.txt, and /pricing.md HTTP Audit Datasets (2026)](https://github.com/verpeak/ai-crawlers-benchmark-2026): Open CC BY 4.0 datasets (100 brands, 15 GEO vendors, 25 Indian D2C brands and agencies) with Wilson 95% confidence intervals and a zero-dependency MIT Python script (`audit.py`) to check robots.txt AI bots, `/llms.txt`, `/pricing.md`, WAF 403/429s, and Offer JSON-LD.
 
 ### Check Your Basics
 
