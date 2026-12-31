@@ -82,6 +82,7 @@ Install one, try it on a real task, and keep what works. You don't need all of t
 ### Specialized
 
 - **[vercel-labs/marketing-team-eve-template](https://github.com/vercel-labs/marketing-team-eve-template)**: A template for a team of marketing agents. For builders who want to run agents as an app, not inside a chat. MIT.
+- **[blotato/contentskills](https://github.com/blotato/contentskills)**: Skills and a local web app for marketers and creators who make short vertical videos with an AI agent. Also has skills for writing, grading, repurposing and scheduling social posts. Vendor-backed: made by Blotato, and scheduling needs a Blotato account. MIT.
 
 ---
 
