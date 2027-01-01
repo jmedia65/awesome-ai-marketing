@@ -81,7 +81,7 @@ Install one, try it on a real task, and keep what works. You don't need all of t
 
 ### Specialized
 
-- **[ahang008/ah-xhs-cover-title](https://github.com/ahang008/ah-xhs-cover-title)**: Short-video and Xiaohongshu cover-copy and headline routing skill built around 85 structural formulas for Chinese social content workflows (190+ stars). MIT.
+- **[ahang008/ah-xhs-cover-title](https://github.com/ahang008/ah-xhs-cover-title)**: Short-video and Xiaohongshu cover-copy and headline routing skill built around 85 structural formulas for Chinese social content workflows. MIT.
 - **[vercel-labs/marketing-team-eve-template](https://github.com/vercel-labs/marketing-team-eve-template)**: A template for a team of marketing agents. For builders who want to run agents as an app, not inside a chat. MIT.
 
 ---
